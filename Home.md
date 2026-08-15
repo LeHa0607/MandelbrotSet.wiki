@@ -14,7 +14,7 @@ Neben den mathematischen Grundlagen liegt ein besonderer Fokus auf der technisch
 Die Berechnung des Bildes wird auf mehrere Web Worker verteilt. Dabei werden einzelne Pixelreihen als separate Aufgaben berechnet.
 
 ### Dokumentation
-[Zur deutschen Dokumentation](DE-1.Einführung)
+[Zur deutschen Dokumentation](https://github.com/LeHa0607/MandelbrotSet/wiki/DE-%E2%80%90-1.-Einf%C3%BChrung)
 
 ---
 

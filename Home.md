@@ -5,7 +5,7 @@
 
 ---
 
-## DE Deutsch
+## DE - Deutsch
 
 Dieses Projekt beschäftigt sich mit der Berechnung und Visualisierung der **Mandelbrotmenge**.
 
@@ -18,7 +18,7 @@ Die Berechnung des Bildes wird auf mehrere Web Worker verteilt. Dabei werden ein
 
 ---
 
-## EN English
+## EN - English
 
 This project focuses on the calculation and visualization of the **Mandelbrot set**.
 

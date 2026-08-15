@@ -27,7 +27,7 @@ In addition to the mathematical foundations, a particular focus is placed on the
 The image calculation is distributed across multiple Web Workers, with individual pixel rows being calculated as separate tasks.
 
 ### Documentation
-[Go to the English documentation](EN-1.-Introduction)
+[Go to the English documentation](https://github.com/LeHa0607/MandelbrotSet/wiki/EN-%E2%80%90-1.-Introduction)
 
 
 ---

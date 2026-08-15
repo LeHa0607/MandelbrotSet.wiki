@@ -18,7 +18,7 @@ Die Berechnung des Bildes wird auf mehrere Web Worker verteilt. Dabei werden ein
 
 ---
 
-## 🇬🇧 English
+##  EN - English
 
 This project focuses on the calculation and visualization of the **Mandelbrot set**.
 

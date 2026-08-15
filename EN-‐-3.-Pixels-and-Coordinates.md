@@ -37,13 +37,13 @@ The x-position of a pixel is converted into a coordinate in the complex plane us
 Where:
 
 - **p<sub>x</sub>** – x-position of the pixel
-- **B** – width of the Canvas
+- **W** – width of the Canvas
 - **x<sub>min</sub>** – minimum displayed x-coordinate
 - **x<sub>max</sub>** – maximum displayed x-coordinate
 
 For the range from -2 to 1:
 
-**c<sub>x</sub> = -2 + p<sub>x</sub> / B * 3**
+**c<sub>x</sub> = -2 + p<sub>x</sub> / W * 3**
 
 ---
 

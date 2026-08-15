@@ -41,9 +41,7 @@ Für den ersten Pixel gilt:
 
 **c<sub>y</sub> = 1,5**
 
-Damit entspricht der Pixel **(0, 0)**
-
-dem Mandelbrot-Punkt **(-2, 1,5)**
+Damit entspricht der Pixel **(0, 0)** dem Mandelbrot-Punkt **(-2, 1,5)**
 
 ---
 
@@ -133,9 +131,7 @@ Es gilt:
 
 **c<sub>y</sub> = 1,5**
 
-Damit entspricht der Pixel **(1, 0)**
-
-dem Mandelbrot-Punkt **(-1,995, 1,5)**
+Damit entspricht der Pixel **(1, 0)** dem Mandelbrot-Punkt **(-1,995, 1,5)**
 
 ---
 

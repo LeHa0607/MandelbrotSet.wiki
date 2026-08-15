@@ -41,13 +41,9 @@ Für den ersten Pixel gilt:
 
 **c<sub>y</sub> = 1,5**
 
-Damit entspricht der Pixel
+Damit entspricht der Pixel **(0, 0)**
 
-**(0, 0)**
-
-dem Mandelbrot-Punkt
-
-**(-2, 1,5)**
+dem Mandelbrot-Punkt **(-2, 1,5)**
 
 ---
 
@@ -83,9 +79,7 @@ Berechnung von y:
 
 **y<sub>1</sub> = 1,5**
 
-Das Ergebnis der ersten Iteration ist somit:
-
-**(-2, 1,5)**
+Das Ergebnis der ersten Iteration ist somit: **(-2, 1,5)**
 
 ---
 
@@ -101,11 +95,7 @@ Der Abstand vom Ursprung wird berechnet:
 
 **a<sub>1</sub> = 2,5**
 
-Da
-
-**2,5 > 2**
-
-ist der Grenzwert bereits nach der ersten Iteration überschritten.
+Da **2,5 > 2** ist der Grenzwert bereits nach der ersten Iteration überschritten.
 
 Die Berechnung für diesen Pixel kann daher beendet werden.
 
@@ -143,13 +133,9 @@ Es gilt:
 
 **c<sub>y</sub> = 1,5**
 
-Damit entspricht der Pixel
+Damit entspricht der Pixel **(1, 0)**
 
-**(1, 0)**
-
-dem Mandelbrot-Punkt
-
-**(-1,995, 1,5)**
+dem Mandelbrot-Punkt **(-1,995, 1,5)**
 
 ---
 
@@ -181,9 +167,7 @@ Berechnung von y:
 
 **y<sub>1</sub> = 1,5**
 
-Das Ergebnis ist:
-
-**(-1,995, 1,5)**
+Das Ergebnis ist: **(-1,995, 1,5)**
 
 ---
 
@@ -197,11 +181,7 @@ Das Ergebnis ist:
 
 **a<sub>1</sub> ≈ 2,496**
 
-Da
-
-**2,496 > 2**
-
-ist der Grenzwert auch bei diesem Pixel nach der ersten Iteration überschritten.
+Da **2,496 > 2** ist der Grenzwert auch bei diesem Pixel nach der ersten Iteration überschritten.
 
 Der Mandelbrot-Punkt **(-1,995, 1,5)** gehört somit nicht zur Mandelbrotmenge.
 

@@ -13,6 +13,7 @@ Folgende Werte werden verwendet:
 | x<sub>max</sub> | 1 |
 | y<sub>min</sub> | -1,5 |
 | y<sub>max</sub> | 1,5 |
+| maximale Iterationen | 100 |
 
 Zuerst wird der Pixel `(0, 0)` untersucht.
 

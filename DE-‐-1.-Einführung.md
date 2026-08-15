@@ -28,6 +28,8 @@ Bleibt die dabei entstehende Zahlenfolge beschränkt, wird der entsprechende Pix
 
 Dadurch entsteht die typische Darstellung der Mandelbrotmenge.
 
+<img width="500" height="281" alt="image" src="https://github.com/user-attachments/assets/d9a589bb-7f23-4570-9b76-8be83f2f8923" />
+
 ---
 
 ## Quellen

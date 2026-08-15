@@ -32,7 +32,7 @@ Both ranges therefore cover **3 units**.
 
 The x-position of a pixel is converted into a coordinate in the complex plane using:
 
-**c<sub>x</sub> = x<sub>min</sub> + p<sub>x</sub> / B * (x<sub>max</sub> - x<sub>min</sub>)**
+**c<sub>x</sub> = x<sub>min</sub> + p<sub>x</sub> / W * (x<sub>max</sub> - x<sub>min</sub>)**
 
 Where:
 
